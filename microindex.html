@@ -1,0 +1,182 @@
+<html>
+<head><!-- This puts an emoji or icon in your browser tab! -->
+<link rel="icon" href="https://fav.farm/🔥">
+</head>
+<body>
+ <header class="top-nav">
+  <span>Pazuzzu's Portfolio 2026</span>
+  <button class="status-dot">Online</button>
+</header>
+<h1>My Web Dev Journey</h1>
+<style>
+  /* 1. Global Screen Setup */
+  body {
+    background-color: #1a1a1a; 
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+    /* 2. The Floating Profile Card */
+  .profile-card {
+    background-color: white;
+    color: #333;
+    max-width: 400px;
+    width: 90%;
+    margin-top: 40px;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0px 15px 35px rgba(0,0,0,0.6);
+  }
+
+  /* 3. The Interactive Image */
+  img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #007bff;
+    object-fit: cover;
+    margin-bottom: 15px;
+    transition: 0.4s ease; /* Smooth zoom */
+  }
+
+  img:hover {
+    transform: scale(1.1) rotate(3deg); /* Image grows and tilts slightly */
+  }
+
+  /* 4. THE BUTTONS (Your exact logic) */
+  a {
+    display: block;
+    background-color: #007bff;
+    color: white;
+    padding: 15px;
+    margin: 15px 0;
+    text-decoration: none;
+    border-radius: 50px; /* Makes them rounded and sleek */
+    font-weight: bold;
+    transition: 0.3s;    /* This makes the hover smooth! */
+  }
+
+  /* 5. THE MAGIC HOVER */
+  a:hover {
+    background-color: #0056b3;
+    transform: translateY(-3px); /* Makes it pop up slightly! */
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+  }
+
+  h1 { margin-bottom: 5px; }
+  h2 { color: #007bff; font-size: 1.2rem; margin-top: 20px; }
+  p { line-height: 1.6; }
+  hr { border: 0; border-top: 1px solid #eee; margin: 20px 0; }
+</style>
+<div class="profile-card">
+<img src="me.jpg" alt="my profile picture" width="200">
+<h1>Pazuzzu</h1>
+<p>Aspiring Web Developer | Aspiring AI Automation expert | Youtuber</p>
+<div class="stats-container">
+  <div class="stat">
+    <strong>3</strong>
+    <span>Days</span>
+  </div>
+  <div class="stat">
+    <strong>12</strong>
+    <span>Projects</span>
+  </div>
+  <div class="stat">
+    <strong>100%</strong>
+    <span>Focus</span>
+  </div>
+</div>
+<hr>
+<h2>My Tech Skills</h2>
+<ul>
+<Li>HTML5 Semantics</Li>
+<Li>Terminal Commands (Koder)</Li>
+<Li>Folder management</Li>
+</ul>
+<h2>Connect with ME</h2>
+<ul>
+<a href="aboladeakintoba04@gmail.com">My Email</a>
+<a href="https://x.com/_iamtheedge">My X profile</a>
+<a href="https://wa.me/2349038864074">Chat me on Whatsapp</a>
+</ul>
+</div>
+</body>
+<style>
+  h1 { margin-bottom: 5px; }
+  h2 { color: #007bff; font-size: 1.2rem; margin-top: 20px; }
+  p { line-height: 1.6; }
+  hr { border: 0; border-top: 1px solid #eee; margin: 20px 0; }
+  .top-nav {
+    position: fixed;        /* MAGIC: This makes it stay at the top! */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+    padding: 15px 0;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 1000;          /* Ensures it stays on top of everything */
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.3);
+}
+
+.status-dot {
+    background: #28a745;    /* Green color */
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    animation: blink 1.5s infinite; /* Bonus: Making it blink! */
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+/* 1. Styling the Stats Bar */
+.stats-container {
+    display: flex;
+    justify-content: space-around;
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat strong {
+    font-size: 1.2rem;
+    color: #007bff;
+}
+
+.stat span {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: #888;
+}
+
+/* 2. THE MOBILE MAGIC (Media Query) */
+@media (max-width: 480px) {
+    .profile-card {
+        width: 95%;      /* Takes up more space on small phones */
+        padding: 20px;   /* Shrinks padding so text doesn't choke */
+    }
+    
+    h1 { font-size: 1.5rem; } /* Makes name fit on one line */
+}
+</style>
+</html>
